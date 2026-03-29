@@ -1,4 +1,5 @@
-Responsible Artificial Intelligence Recommendations (RAIR) Data
+**Responsible Artificial Intelligence Recommendations (RAIR) Data**
+
 This dataset contains 682 recommendations for responsible AI, from 37 documents dated between 2020-2025. Each recommendation has between one and five topical labels, with 1,480 labels overall in the data. The data is also tagged by its source type, for example government, academia, or international organizations. 
 
 Acknowledgements
